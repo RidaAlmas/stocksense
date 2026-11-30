@@ -42,3 +42,11 @@ walk, and standard indicators add little on their own.
 
 **Limitations:** one test window, 8 large-cap stocks, no significance testing,
 simple long-only rules and a flat cost assumption. Not financial advice.
+
+## Dashboard
+
+Run locally with `python -m streamlit run app.py`.
+
+![Price and indicators](docs/dashboard-price.png)
+![Model comparison](docs/dashboard-models.png)
+![Backtest](docs/dashboard-backtest.png)
