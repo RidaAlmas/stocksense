@@ -38,3 +38,15 @@ def align(true: pd.Series, pred: pd.Series):
     """Drop rows where either series is NaN so metrics compare like with like."""
     both = pd.concat([true, pred], axis=1).dropna()
     return both.iloc[:, 0], both.iloc[:, 1]
+
+
+def directional_accuracy(y_true, y_pred, y_prev) -> float:
+    """Share of days where the predicted direction (up/down vs yesterday) was right.
+
+    Returns NaN if the model never predicts a move (e.g. the naive baseline).
+    """
+    y_true, y_pred, y_prev = (np.asarray(a) for a in (y_true, y_pred, y_prev))
+    pred_move = np.sign(y_pred - y_prev)
+    if not pred_move.any():
+        return float("nan")
+    return float(np.mean(pred_move == np.sign(y_true - y_prev)) * 100)
