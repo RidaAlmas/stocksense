@@ -51,4 +51,5 @@ Run locally with `python -m streamlit run app.py`.
 ![Model comparison](docs/dashboard-models.png)
 ![Backtest](docs/dashboard-backtest.png)
 
-**Live demo:** https://stocksense-rida.streamlit.app/
+**Live demo:** https://stocksense-rida.streamlit.app
+*(Free hosting: if the app has been idle, click "Yes, get this app back up!" and wait about a minute.)*
