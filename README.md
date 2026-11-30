@@ -51,4 +51,4 @@ Run locally with `python -m streamlit run app.py`.
 ![Model comparison](docs/dashboard-models.png)
 ![Backtest](docs/dashboard-backtest.png)
 
-**Live demo:** https://stocksense-juqqs7vrola8ddwz9av6pb.streamlit.app
+**Live demo:** https://stocksense-rida.streamlit.app/
