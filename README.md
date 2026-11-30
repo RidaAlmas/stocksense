@@ -32,6 +32,7 @@ past data, and tests check that no future information leaks in.
 | Buy & hold | n/a | n/a | +13.8% | 0.31 |
 
 \* Below 1.0 would mean more accurate than predicting "tomorrow = today".
+
 \** Long-only strategy after 0.1% transaction cost per trade.
 
 **Findings:** none of the models beat the "tomorrow = today" baseline on any
